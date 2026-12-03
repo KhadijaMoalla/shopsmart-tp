@@ -1,0 +1,34 @@
+# ===== Java / Maven =====
+target/
+*.class
+*.jar.original
+*.log
+
+# ===== Node / Vite =====
+node_modules/
+dist/
+.env.local
+
+# ===== IDE =====
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+.springBeans
+
+# ===== Systeme =====
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===== Fichiers locaux de diagnostic =====
+mysql-error.log
+shopsmart-reset-mysql*.log
+
+# ===== Images d'un autre projet (non liees a ShopSmart) =====
+fitclub-preview-*.png
