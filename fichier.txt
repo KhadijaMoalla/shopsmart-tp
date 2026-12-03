@@ -1,0 +1,3 @@
+API : http://localhost:8082/api/clients
+Swagger : http://localhost:8082/swagger-ui.html
+Frontend : http://localhost:5173
